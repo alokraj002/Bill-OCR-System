@@ -1,0 +1,8 @@
+# Install the CUDA-compatible PaddlePaddle GPU wheel separately first.
+# See README.md; the correct wheel depends on your CUDA/runtime compatibility.
+paddleocr>=3.0,<4.0
+streamlit>=1.36
+pandas>=2.0
+opencv-python-headless>=4.8
+PyMuPDF>=1.24
+Pillow>=10.0
