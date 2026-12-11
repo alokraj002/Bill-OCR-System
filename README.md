@@ -23,11 +23,6 @@ BillVision-AI/
 ├── bill_extractor.py
 ├── config.py
 ├── requirements.txt
-├── README.md
-├── .gitignore
-├── assets/
-├── sample_bills/
-└── output/
 ```
 
 ## Hardware requirements
@@ -113,27 +108,3 @@ Open the local Streamlit address printed in the terminal, upload a bill, and wai
 - Currency is currently assumed to be INR; adapt the parser for other currencies.
 - Always verify extracted totals before using them for reimbursement, bookkeeping, or payments.
 
-## GitHub upload
-
-```bash
-git add .
-git commit -m "Initial GPU-powered BillVision AI project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/BillVision-AI.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username. If a remote already exists, check it with `git remote -v` instead of adding it again.
-
-## Roadmap
-
-- Improve table and line-item extraction.
-- Add confidence scores and bounding-box visualization.
-- Add multi-page bill grouping and batch processing.
-- Add configurable language selection.
-- Add structured JSON and Excel exports.
-- Add automated tests with anonymized sample receipts.
-
-## Disclaimer
-
-This project is an educational/demo tool. OCR and heuristic extraction can make mistakes. Review all extracted information manually.
