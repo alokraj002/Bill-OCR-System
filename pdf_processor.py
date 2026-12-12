@@ -1,5 +1,5 @@
 from pathlib import Path
-import fitz  # PyMuPDF
+import fitz
 from PIL import Image
 import io
 import tempfile
