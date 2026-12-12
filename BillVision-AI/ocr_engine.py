@@ -1,7 +1,6 @@
 from paddleocr import PaddleOCR
 import paddle
 
-# GPU-only configuration: fail fast rather than silently switching to CPU.
 if not paddle.is_compiled_with_cuda():
     raise RuntimeError(
         "GPU-enabled PaddlePaddle is not installed. Install the CUDA-compatible "
@@ -18,7 +17,6 @@ except Exception as exc:
         "Could not initialize NVIDIA GPU. Verify the NVIDIA driver and CUDA compatibility."
     ) from exc
 
-# PaddleOCR 3.x GPU inference.
 ocr = PaddleOCR(
     use_doc_orientation_classify=False,
     use_doc_unwarping=False,
